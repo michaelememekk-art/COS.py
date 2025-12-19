@@ -1,2 +1,2 @@
 # COS.py
-DICTIONARY
+PYTHON
